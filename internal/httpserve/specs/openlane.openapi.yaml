@@ -1254,6 +1254,8 @@ components:
                     type: string
                 message:
                     type: string
+                needs_login:
+                    type: boolean
                 needs_sso:
                     type: boolean
                 redirect_uri:

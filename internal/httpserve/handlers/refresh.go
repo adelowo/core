@@ -75,7 +75,7 @@ func (h *Handler) RefreshHandler(ctx echo.Context) error {
 	}
 
 	if status.Enforced {
-		authURL, err := h.generateSSOAuthURL(ctx, claims.OrgID)
+		authURL, _, err := h.generateSSOAuthURL(ctx, claims.OrgID)
 		if err != nil {
 			return h.BadRequest(ctx, err)
 		}

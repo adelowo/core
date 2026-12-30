@@ -1757,6 +1757,9 @@
           "message": {
             "type": "string"
           },
+          "needs_login": {
+            "type": "boolean"
+          },
           "needs_sso": {
             "type": "boolean"
           },
